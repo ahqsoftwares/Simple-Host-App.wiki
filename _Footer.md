@@ -1,0 +1,1 @@
+© AHQ Softwares @ Simple Host Devs
